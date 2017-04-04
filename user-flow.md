@@ -324,7 +324,7 @@ Response
 ]
 ```
 
-* ## cancel-reserve api
+* ## delete-reserve api
 
 ```DELETE /reserv/{reserv_id}/delete```
 
