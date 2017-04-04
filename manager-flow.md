@@ -109,6 +109,59 @@ Response: status 200 OK
 # Confirm Booking
 ![](https://github.com/up1/soa_group3/blob/master/image/manager_blueprint/4_Manager_confirm_book.jpg)
 
+* ## list-of-reserve api
+
+```GET /reserv```
+
+Request
+```javascript
+{ 
+    "reserv_field_id": 1
+}
+````
+Response
+
+```javascript
+[
+  {
+    "reserv_id": 1,
+    "reserv_user": "TestUser",
+    "reserv_field_id": 1,
+    "reserv_ex_id": 1,
+    "reserv_time": 1,
+    "reserv_date": "2017-03-12",
+    "reserv_status": "pending"
+  },
+  {
+    "reserv_id": 2,
+    "reserv_user": "TestUser",
+    "reserv_field_id": 1,
+    "reserv_ex_id": 1,
+    "reserv_time": 2,
+    "reserv_date": "2017-03-12",
+    "reserv_status": "pending"
+  },
+  {
+    "reserv_id": 3,
+    "reserv_user": "TestUser",
+    "reserv_field_id": 1,
+    "reserv_ex_id": 1,
+    "reserv_time": 3,
+    "reserv_date": "2017-03-12",
+    "reserv_status": "pending"
+  },
+  {
+    "reserv_id": 4,
+    "reserv_user": "TestUser",
+    "reserv_field_id": 1,
+    "reserv_ex_id": 1,
+    "reserv_time": 4,
+    "reserv_date": "2017-03-12",
+    "reserv_status": "pending"
+  }
+]
+```
+
 * ## confirm-reserve api
 
 ```put /reserv/{reserv_id}/confirm```
@@ -131,6 +184,79 @@ Response : status 200 OK
 
 # Cancel Booking
 ![](https://github.com/up1/soa_group3/blob/master/image/manager_blueprint/5_Manager_cancel_book.jpg)
+
+* ## list-of-reserve api
+
+```GET /reserv```
+
+Request
+```javascript
+{ 
+    "reserv_field_id": 1
+}
+````
+Response
+
+```javascript
+[
+  {
+    "reserv_id": 1,
+    "reserv_user": "TestUser",
+    "reserv_field_id": 1,
+    "reserv_ex_id": 1,
+    "reserv_time": 1,
+    "reserv_date": "2017-03-12",
+    "reserv_status": "pending"
+  },
+  {
+    "reserv_id": 2,
+    "reserv_user": "TestUser",
+    "reserv_field_id": 1,
+    "reserv_ex_id": 1,
+    "reserv_time": 2,
+    "reserv_date": "2017-03-12",
+    "reserv_status": "pending"
+  },
+  {
+    "reserv_id": 3,
+    "reserv_user": "TestUser",
+    "reserv_field_id": 1,
+    "reserv_ex_id": 1,
+    "reserv_time": 3,
+    "reserv_date": "2017-03-12",
+    "reserv_status": "pending"
+  },
+  {
+    "reserv_id": 4,
+    "reserv_user": "TestUser",
+    "reserv_field_id": 1,
+    "reserv_ex_id": 1,
+    "reserv_time": 4,
+    "reserv_date": "2017-03-12",
+    "reserv_status": "pending"
+  }
+]
+```
+
+* ## confirm-reserve api
+
+```put /reserv/{reserv_id}/confirm```
+
+Request
+
+```javascript
+{
+    "reserv_id": 21
+}
+```
+
+Response : status 200 OK
+
+```javascript
+{
+}
+```
+
 
 * ## cancel-reserve api
 
