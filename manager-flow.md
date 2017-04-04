@@ -35,7 +35,7 @@ Request
 ```javascript
 {
     "username": "manager"
-    "password": "username"
+    "password": "manager"
 }
 ```
 
