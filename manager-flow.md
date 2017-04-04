@@ -154,6 +154,34 @@ Response : status 200 OK
 # Manage Account
 ![](https://github.com/up1/soa_group3/blob/master/image/manager_blueprint/Manager_manage.jpg)
 
+
+* ## user-detail api
+
+```GET /user/{id}```
+
+Request
+
+```javascript
+{
+    "id": 1
+}
+```
+
+Response
+
+```javascript
+{
+  "id": 1,
+  "fullname": "TestUser",
+  "email": "user@test.com",
+  "address": "address1",
+  "picture": "Tc/f/d/s",
+  "username": "manager",
+  "password": "manager",
+  "role": "manager"
+}
+```
+
 * ## update-profile api
 
 ```put /user/{id}/update```
